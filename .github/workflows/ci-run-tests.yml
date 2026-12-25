@@ -12,10 +12,10 @@ on:
 jobs:
   run-tests:
     runs-on: ${{ matrix.os }}
-     strategy:
+    strategy:
       fail-fast: false
       matrix:
-       os: [ubuntu-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
 
     steps:
       - name: Checkout repository
